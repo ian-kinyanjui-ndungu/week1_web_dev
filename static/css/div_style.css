@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(236, 235, 235);
+    margin:0;
+    padding: 30px;
+
+}
+/* h2, :hover{
+
+    color: rgb(255, 255, 255);
+    background-color: rgb(34, 197, 88);
+    border: 1px solid #aa1616;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+} */
+
+
+.container, :hover, :focus{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* background-color:aqua */
+}
+
+/* .card, :hover, :focus{
+    padding: 10px;
+    color: rgb(7, 7, 95);
+    background-color: rgb(210, 43, 43);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+} */  
+
+.card{
+    background-color: white;
+    padding:20px;
+    border-radius:12px;
+    width: 200px;
+    BOX-SHADOW: 0 rgba(18, 13, 45, 0.2);
+    transition:slow 0.2s ease-in-out;
+    text-align: center;
+}
+
+.card h2{
+    color:darkviolet
+}
+
+.card p{
+    transform:translateY(-5px);
+    box-shadow: 0 4px 8px 20px rgba(15, 183, 52, 0.2);
+}
+
+.navbar{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap:15px;
+}
+
+.logo{
+    color:rgb(220, 122, 11);
+    font-size: 30px;
+}
+
+
+.nav-list{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-list a{
+    text-decoration: none;
+    color:rgb(158, 101, 26);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+.nav-list a:hover{
+    color:rgb(219, 176, 20);
+}

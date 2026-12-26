@@ -1,0 +1,28 @@
+body{
+    background-image: url('https://www.pinterest.com/pin/529595237452152327/');
+    background-repeat: no-repeat;
+    background-size: cover;
+table{
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width:100%;
+}
+
+table th{
+    border: 1px solid #ddd;
+    padding: 1px;
+    background-color: rgb(29, 55, 149);
+    color: white;
+}
+
+table td{
+    border: 2px solid #ddd;
+    padding:4px;
+    color: rgb(10, 55, 149);
+    /* background-color: rgb(236, 235, 235); */
+    background-image:url('https://www.pinterest.com/pin/529595237452152327/')
+}
+
+tr:nth-child(even){
+    background-color: rgb(201, 28, 28);
+}
